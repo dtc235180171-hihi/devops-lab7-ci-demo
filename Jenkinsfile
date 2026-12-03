@@ -44,7 +44,7 @@ pipeline {
                 dir('sample-java-app') {
                     withSonarQubeEnv('SonarQube') {
                         withCredentials([
-                            string(credentialsId: 'sonarqube-token',
+                            string(credentialsId: 'sonar-token',
                                    variable: 'SONAR_TOKEN')
                         ]) {
                             sh '''
