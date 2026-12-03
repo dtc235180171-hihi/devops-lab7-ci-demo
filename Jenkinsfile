@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -44,14 +45,16 @@ pipeline {
                 dir('sample-java-app') {
                     withSonarQubeEnv('SonarQube') {
                         withCredentials([
-                            string(credentialsId: 'sonar-token',
-                                   variable: 'SONAR_TOKEN')
+                            string(
+                                credentialsId: 'sonar-token',
+                                variable: 'SONAR_TOKEN'
+                            )
                         ]) {
                             sh '''
-                                mvn sonar:sonar \
-                                  -Dsonar.projectKey=devops-lab7 \
-                                  -Dsonar.projectName="DevOps Lab 7" \
-                                  -Dsonar.token="$SONAR_TOKEN"
+                                mvn org.sonarsource.scanner.maven:sonar-maven-plugin:3.11.0.3922:sonar \
+                                  "-Dsonar.projectKey=devops-lab7" \
+                                  "-Dsonar.projectName=DevOps Lab 7" \
+                                  "-Dsonar.token=$SONAR_TOKEN"
                             '''
                         }
                     }
