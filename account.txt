@@ -1,0 +1,7 @@
+sonar: http://localhost:9000/
+admin
+292005Ttt
+nexus: http://localhost:8081/
+admin
+292005Ttt
+jenkins: http://localhost:8080/
