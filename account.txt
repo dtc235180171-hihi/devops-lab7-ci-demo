@@ -1,6 +1,7 @@
 sonar: http://localhost:9000/
 admin
 292005Ttt
+sqa_ef12c4b5c6d15c2b744c6dba7a12ad753211682a
 nexus: http://localhost:8081/
 admin
 292005Ttt
